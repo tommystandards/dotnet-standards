@@ -11,9 +11,9 @@ config:
 ---
 flowchart TB
     Agent([Coding agent]):::outside
-    Market[[tjentic marketplace]]:::outside
+    Market[[tommystandards marketplace]]:::outside
     TJA[(TJ Agents repositories, private)]:::outside
-    subgraph Repo[dotnet-standards]
+    subgraph Repo[tommystandards/dotnet]
         Dotnet[dotnet plugin]:::inside
         Efcore[efcore plugin]:::inside
         Asp[aspnetcore plugin]:::inside
@@ -34,7 +34,7 @@ flowchart TB
     classDef outside fill:#F2CC60,stroke:#9A6700,color:#1F2328
 ```
 
-To start, select `dotnet` in a project with the plugin list from the tjentic marketplace, then open a session and invoke a skill such as `dotnet:naming`. The marketplace entries for these plugins are added separately.
+To start, select `dotnet` in a project with the plugin list from the tommystandards marketplace, then open a session and invoke a skill such as `dotnet:naming`. The marketplace entries for these plugins are added separately.
 
 The rules were ported from the TJ Agents `dotnet` repository at `8aadd89` (private) and `aspire` at `17fbb2e`.
 
